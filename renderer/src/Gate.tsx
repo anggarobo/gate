@@ -1,4 +1,7 @@
 import Section1 from "./Section1"
+import Section2 from "./Section2"
+import Section3 from "./Section3"
+import Section4 from "./Section4"
 
 function Card() {
     return (
@@ -16,12 +19,11 @@ function Card() {
 export default function GateComponent() {
     return (
         <div className="p-6 bg-blue-100 h-full">
-            <div className="flex gap-6 flex-col">
+            <div className="flex gap-4 flex-col">
                 <Section1 />
-                <Section1 />
-                <Section1 />
-                <Section1 />
-                <Section1 />
+                <Section2 />
+                <Section3 />
+                <Section4 />
             </div>
         </div>
     )

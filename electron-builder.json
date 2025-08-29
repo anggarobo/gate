@@ -1,5 +1,5 @@
 {
-  "appId": "com.angga.serial",
+  "appId": "com.angga.gate",
   "files": ["_dist"],
   "extraResources": ["_dist/src/preload", "_dist/renderer"],
   "icon": "./desktopIcon.png",

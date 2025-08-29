@@ -5,7 +5,7 @@ const isDev = !app.isPackaged
 
 export default {
     APP_PATH,
-    MAIN_PATH: APP_PATH.concat(isDev ? ".": "..", "/dist/main/index.js"),
-    PRELOAD_PATH: APP_PATH.concat(isDev ? ".": "..", "/dist/preload/index.js"),
-    RENDERER_PATH: APP_PATH.concat(isDev ? ".": "..", "/dist/renderer/index.js"),
+    MAIN_PATH: APP_PATH.concat(isDev ? ".": "..", "/_dist/src/main/index.js"),
+    PRELOAD_PATH: APP_PATH.concat(isDev ? ".": "..", "/_dist/src/preload/index.js"),
+    RENDERER_PATH: APP_PATH.concat(isDev ? ".": "..", "/_dist/renderer/index.js"),
 }

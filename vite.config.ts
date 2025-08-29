@@ -10,7 +10,7 @@ export default defineConfig({
     tailwindcss()
   ],
   build: {
-    outDir: '../_dist/renderer',
+    outDir: './_dist/public',
     emptyOutDir: true,
   },
   resolve: {

@@ -6,12 +6,13 @@ import * as serial from './modules/serial.js';
 import { createMenu } from './modules/menu.js';
 import __path from './utils/path.js'
 import __platform from './utils/platform.js'
-import so from './modules/shared-object.js';
+// import so from './modules/shared-object.js';
 import openConsoleWindow from '../console/index.js';
 
 const isDev = !app.isPackaged;
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+console.log({__dirname, t: path.resolve(__dirname, '../../renderer/index.html')})
 
 app.whenReady().then(() => {
   const preload_path = path.join(__dirname, '../preload/index.js')
@@ -40,13 +41,14 @@ app.whenReady().then(() => {
     console.log('Loading localhost...');
     win.loadURL('http://localhost:5173');
   } else {
+    // TODO: FIX WHEN BUILD
     console.log('Loading preload_path local file...');
-    win.loadFile(path.join(__dirname, '../renderer/index.html'));
+    win.loadFile(path.resolve(__dirname, '../../renderer/index.html'));
   }
 
   // Coba panggil fungsi dari .so/.dll
-  console.log('[nativeffi] Datetime:', so.getCurrentDatetime());
-  console.log('[nativeffi] InputParam:', so.getInputParam(12345));
+  // console.log('[nativeffi] Datetime:', so.getCurrentDatetime());
+  // console.log('[nativeffi] InputParam:', so.getInputParam(12345));
   serial.init(win)
   createMenu(win, isDev)
   ipcMain.handle("platform", (e) => {
